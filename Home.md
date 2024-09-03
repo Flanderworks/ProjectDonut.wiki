@@ -23,4 +23,22 @@ Lore
 * Inhabitants of Flandaria
 * History of Flandaria
 
+Collectables
+* Cards - released in series (i.e. Series 1, 2, 3)
+
+Enlightenment
+* Gain enlightenment to one of many deities
+** Each progression with a deity decreases enlightenment with other deities until 0
+
+TODO:
+* Added terminal/console
+
+Crafting
+* ?
+
+Building
+* Will this be good?
+
+
+
 
