@@ -42,3 +42,10 @@ Building
 Trains
 
 
+Biomes
+* Grasslands 
+* Winter lands
+* Volcanic
+* Desert
+* Swamp/Wetlands 
+* Jungle?
