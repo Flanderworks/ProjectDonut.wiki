@@ -6,6 +6,11 @@ Procedural Map Generation
 * Town/Village
 * Castle
 
+Village/Towns
+* Buy plot 
+* Build house from crafted items
+* Build farm fields and pens
+* Purchase seeds and animals to raise
 
 
 Raised rock sections on world map
