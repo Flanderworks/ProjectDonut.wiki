@@ -16,7 +16,7 @@ Village/Towns
 Raised rock sections on world map
 * Need to generate using new perlin noise
 * Allow trees on top, no structures unless access is guaranteed 
-
+* Generate entrances to caves
 
 Combat
 * Turn-based or action?
