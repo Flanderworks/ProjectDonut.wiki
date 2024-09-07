@@ -57,3 +57,9 @@ Biomes
 * Desert
 * Swamp/Wetlands 
 * Jungle?
+
+Sailing/Naval Transport System
+* Each chunk has a chance to generate a port
+* Player can travel between ports for money to other ports
+** Destination ports must be previously discovered on foot
+** Price depends on distance (use Astar to calculate)
