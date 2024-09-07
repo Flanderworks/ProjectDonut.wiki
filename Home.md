@@ -16,6 +16,14 @@ Weather/Seasons/Time of Day
 * Seasons
 * Rolling weather effects - wind, rain, thunder/lightning, sunny
 
+To do:
+* Add quakeconsole NuGet packages
+* Experiment with existing sprite sheets
+* Add platforms to world map based on height
+* Dungeons 
+** Add breakables 
+** Add lighting
+
 Player Class
 * ?
 
