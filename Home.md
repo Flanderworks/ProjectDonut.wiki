@@ -6,6 +6,13 @@ Procedural Map Generation
 * Town/Village
 * Castle
 
+
+
+Raised rock sections on world map
+* Need to generate using new perlin noise
+* Allow trees on top, no structures unless access is guaranteed 
+
+
 Combat
 * Turn-based or action?
 
