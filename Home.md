@@ -2,16 +2,31 @@ Welcome to the ProjectDonut/Flandaria wiki!
 
 # Procedural Map Generation
 * World
-* Dungeon
-* Town/Village
-* Castle
-* Caves
+    * Different biomes
+    * Instance Structures
+        * Dungeons
+        * Caves
+        * Civilisations 
+            * Villages
+            * Towns
+            * Castles
+            * Ports (naval transport)
+    * Static Structures
+        * Deity statues
+        * Bridges
+        * Ruins
+    * Travelling caravans/salesmen?
+    * Enemy encounters?
+        * Instance real-time combat?
 
 # Village/Towns
 * Buy plot 
 * Build house from crafted items
 * Build farm fields and pens
 * Purchase seeds and animals to raise
+* Contains NPCs of different professions
+    * NPCs have schedule of working, eating, socialising, sleeping etc
+* Farms have animals and/or crops
 
 # Forests
 * Have small chance to have clearing
