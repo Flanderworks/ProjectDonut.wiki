@@ -120,3 +120,6 @@ Welcome to the ProjectDonut/Flandaria wiki!
 # Activities 
 * Fishing 
     * Provides food, crafting materials 
+
+# Items
+* Different tiers of items (common, uncommon, rare, mythic?, legendary?) workshop new names and progression for this
