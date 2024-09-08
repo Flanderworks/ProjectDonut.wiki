@@ -26,7 +26,10 @@ Welcome to the ProjectDonut/Flandaria wiki!
 
 # NPCS
 * Different races, classes, occupations
-* Clicking on them shows info window with name, species, profession, etc
+* Clicking on them shows info window with 
+    * name, 
+    * species, 
+    * profession, etc
 * When mouse over, a corner box indicators appear to show player they can be clicked
 * Races include rabbit, mouse, fox, badger, beaver, otter, bear, (reptiles? Snakes, lizards, etc), 
 * Interactions such as buy, sell, trade, repair, hire? (Follow player with their services for a limited time, option to renew contract on expiry, healers, fighters, mages, thieves, etc), talk/rumours/gossip (maybe AI generate these?)
