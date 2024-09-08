@@ -115,3 +115,7 @@ Welcome to the ProjectDonut/Flandaria wiki!
 * Player can travel between ports for money to other ports
 * Destination ports must be previously discovered on foot
 * Price depends on distance (use Astar to calculate)
+
+# Activities 
+* Fishing 
+    * Provides food, crafting materials 
