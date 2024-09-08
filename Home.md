@@ -12,6 +12,11 @@ Village/Towns
 * Build farm fields and pens
 * Purchase seeds and animals to raise
 
+Forests
+* Have small chance to have clearing
+* Spawn more than trees to make a forest
+* When choppingloga, replace game with stump 
+
 
 Raised rock sections on world map
 * Need to generate using new perlin noise
