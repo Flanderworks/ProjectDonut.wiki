@@ -58,6 +58,8 @@ Welcome to the ProjectDonut/Flandaria wiki!
 * ?
 
 # Lore
+* Aesthetic 
+    * Woodlandpunk, critterpunk, bit of steampunk
 * Inhabitants of Flandaria
 * History of Flandaria
 * Could this be procedurally generated?
