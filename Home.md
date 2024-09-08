@@ -5,6 +5,7 @@ Welcome to the ProjectDonut/Flandaria wiki!
 * Dungeon
 * Town/Village
 * Castle
+* Caves
 
 # Village/Towns
 * Buy plot 
@@ -14,13 +15,13 @@ Welcome to the ProjectDonut/Flandaria wiki!
 
 # Forests
 * Have small chance to have clearing
-* Spawn more than trees to make a forest
-* When choppingloga, replace game with stump 
+* Spawn more than trees to make a forest, bushes, shrubs, fallen logs, etc
+* When chopping trees replace with chopped stump 
 
-
-# Raised rock sections on world map
+# Caves (Instance Type)
+* Raised rock sections on world map
 * Need to generate using new perlin noise
-* Allow trees on top, no structures unless access is guaranteed 
+* Allow trees on top, no structures unless access is guaranteed somehow 
 * Generate entrances to caves
 
 # NPCS
@@ -47,8 +48,8 @@ Welcome to the ProjectDonut/Flandaria wiki!
 * Experiment with existing sprite sheets
 * Add platforms to world map based on height
 * Dungeons 
-** Add breakables 
-** Add lighting
+* Add breakables 
+* Add lighting
 
 # Player Class
 * ?
@@ -56,23 +57,29 @@ Welcome to the ProjectDonut/Flandaria wiki!
 # Lore
 * Inhabitants of Flandaria
 * History of Flandaria
+* Could this be procedurally generated?
 
 # Collectables
 * Cards - released in series (i.e. Series 1, 2, 3)
 
 # Enlightenment
+* Atone to statues around the world
 * Gain enlightenment to one of many deities
 * Each progression with a deity decreases enlightenment with other deities until 0
 
 
 # Crafting
-* ?
+* Craft weapons, armour, consumables, and building pieces.
 
 # Building
-* Will this be good?
+* Buy a plot in a town and build a house and farm
+* Purchase or craft materials to build these things
+
 
 # Trains
-* Would be kinda cool but kinda outta place
+* Would be kinda cool but kinda outta place? Hmm
+* Could be stepping on the toes of naval travel
+* Might ruin exploration 
 
 
 # Biomes
