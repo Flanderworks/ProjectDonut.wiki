@@ -21,6 +21,7 @@ Welcome to the ProjectDonut/Flandaria wiki!
 
 # Village/Towns
 * Buy plot 
+* Place crafting stations (upgradable)
 * Build house from crafted items
 * Build farm fields and pens
 * Purchase seeds and animals to raise
