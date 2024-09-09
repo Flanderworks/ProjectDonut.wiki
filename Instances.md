@@ -22,6 +22,8 @@
 * Contains NPCs of different professions
     * NPCs have schedule of working, eating, socialising, sleeping etc
 * Farms have animals and/or crops
+* Include potential to buy existing establishments?
+    * They make editable in build mode, players can keep or destroy
 
 # TODO: Village/Town Building Generation
 * Convert input of generation to build off datamaps (int[,])
