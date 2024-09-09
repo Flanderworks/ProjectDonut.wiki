@@ -3,14 +3,13 @@ Welcome to the ProjectDonut/Flandaria wiki!
 # Procedural Map Generation
 * World
     * Different biomes
+        * Grasslands 
+        * Winter lands
+        * Volcanic
+        * Desert
+        * Swamp/Wetlands 
+        * Jungle?
     * Instance Structures
-        * Dungeons
-        * Caves
-        * Civilisations 
-            * Villages
-            * Towns
-            * Castles
-            * Ports (naval transport)
     * Static Structures
         * Deity statues
         * Bridges
@@ -19,26 +18,14 @@ Welcome to the ProjectDonut/Flandaria wiki!
     * Enemy encounters?
         * Instance real-time combat?
 
-# Village/Towns
-* Buy plot 
-* Place crafting stations (upgradable)
-* Build house from crafted items
-* Build farm fields and pens
-* Purchase seeds and animals to raise
-* Contains NPCs of different professions
-    * NPCs have schedule of working, eating, socialising, sleeping etc
-* Farms have animals and/or crops
+
 
 # Forests
 * Have small chance to have clearing
 * Spawn more than trees to make a forest, bushes, shrubs, fallen logs, etc
 * When chopping trees replace with chopped stump 
 
-# Caves (Instance Type)
-* Raised rock sections on world map
-* Need to generate using new perlin noise
-* Allow trees on top, no structures unless access is guaranteed somehow 
-* Generate entrances to caves
+
 
 # NPCS
 * Different races, classes, occupations
@@ -101,15 +88,6 @@ Welcome to the ProjectDonut/Flandaria wiki!
 * Would be kinda cool but kinda outta place? Hmm
 * Could be stepping on the toes of naval travel
 * Might ruin exploration 
-
-
-# Biomes
-* Grasslands 
-* Winter lands
-* Volcanic
-* Desert
-* Swamp/Wetlands 
-* Jungle?
 
 # Sailing/Naval Transport System
 * Each chunk has a chance to generate a port
