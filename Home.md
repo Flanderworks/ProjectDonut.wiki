@@ -21,10 +21,6 @@ Welcome to the ProjectDonut/Flandaria wiki!
 
 # Inventory System
 
-# Weather/Seasons/Time of Day
-* Day/Night system?
-* Seasons
-* Rolling weather effects - wind, rain, thunder/lightning, sunny
 
 # To do:
 * Add quakeconsole NuGet packages
