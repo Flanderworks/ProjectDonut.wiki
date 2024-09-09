@@ -9,7 +9,7 @@ Welcome to the ProjectDonut/Flandaria wiki!
         * Desert
         * Swamp/Wetlands 
         * Jungle?
-    * Instance Structures
+    * [Instance Structures](https://github.com/RuggedRadius/ProjectDonut/wiki/Instances)
     * Static Structures
         * Deity statues
         * Bridges
