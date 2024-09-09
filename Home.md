@@ -79,7 +79,7 @@ Welcome to the ProjectDonut/Flandaria wiki!
 # Items
 * Different tiers of items (common, uncommon, rare, mythic?, legendary?) workshop new names and progression for this
 
-# Player Profession
+# Player Progression
 * Skills tree
     * Points each level 
     * Some skills added/enhanced by equipment 
