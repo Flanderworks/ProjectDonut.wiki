@@ -24,6 +24,7 @@
 * Farms have animals and/or crops
 * Include potential to buy existing establishments?
     * They make editable in build mode, players can keep or destroy
+    * NPC will leave town? services from that NPC no longer available.
 
 # TODO: Village/Town Building Generation
 * Convert input of generation to build off datamaps (int[,])
