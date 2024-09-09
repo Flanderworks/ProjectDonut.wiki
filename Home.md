@@ -130,3 +130,6 @@ Welcome to the ProjectDonut/Flandaria wiki!
     * Some skills added/enhanced by equipment 
 * Attributes 
     * Given points each level to spend
+
+# Collisions
+![image](https://github.com/user-attachments/assets/fef5fe66-b540-4d2a-a9dc-6cecdf11d3f5)
