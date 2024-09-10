@@ -42,6 +42,7 @@ Welcome to the ProjectDonut/Flandaria wiki!
 
 # Collectables
 * Cards - released in series (i.e. Series 1, 2, 3)
+* Coins?
 
 # Enlightenment
 * Atone to statues around the world
