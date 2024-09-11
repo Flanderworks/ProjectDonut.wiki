@@ -85,3 +85,8 @@ Welcome to the ProjectDonut/Flandaria wiki!
 
 # Collisions
 ![image](https://github.com/user-attachments/assets/fef5fe66-b540-4d2a-a9dc-6cecdf11d3f5)
+
+# Mounts
+* Have mounts
+* Rideable in world
+* Rideable in town/village/castle roads only
