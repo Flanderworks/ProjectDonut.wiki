@@ -96,4 +96,4 @@ Welcome to the ProjectDonut/Flandaria wiki!
     * Friendly
     * Not friendly
 * Dragons
-* Walking Cities/Towns/Castles
+* Walking Cities/Towns/Castles/Buildings?
