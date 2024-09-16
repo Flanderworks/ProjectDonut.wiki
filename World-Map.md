@@ -20,3 +20,13 @@
 * Have small chance to have clearing
 * Spawn more than trees to make a forest, bushes, shrubs, fallen logs, etc
 * When chopping trees replace with chopped stump 
+
+# World Creatures
+## Land
+* Roaming giants
+    * Friendly/Not friendly
+* Dragons
+* Walking Cities/Towns/Castles/Buildings?
+## Sea
+* Krakens
+* Serpents
