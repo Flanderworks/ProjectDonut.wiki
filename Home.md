@@ -90,10 +90,3 @@ Welcome to the ProjectDonut/Flandaria wiki!
 * Have mounts
 * Rideable in world
 * Rideable in town/village/castle roads only
-
-# World Creatures
-* Roaming giants
-    * Friendly
-    * Not friendly
-* Dragons
-* Walking Cities/Towns/Castles/Buildings?
