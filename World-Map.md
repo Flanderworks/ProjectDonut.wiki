@@ -16,6 +16,22 @@
     * Enemy encounters?
         * Instance real-time combat?
 
+# Structures 
+* Villages (small)
+* Towns (larger)
+* Castles (largest, different tilesett)
+* Caves
+* Biome specific
+    * Desert
+        * Pyramids, egyptian based monuments
+    * Ashlands
+        * Volcanoes
+        * Lava springs
+* Raised rock layer
+    * Produces cave entrances
+    * Waterfalls
+
+
 # Forests
 * Have small chance to have clearing
 * Spawn more than trees to make a forest, bushes, shrubs, fallen logs, etc
