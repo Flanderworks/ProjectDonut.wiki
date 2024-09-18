@@ -21,16 +21,26 @@
 * Towns (larger)
 * Castles (largest, different tilesett)
 * Caves
+* Randomised ruins
+    * Towers
+    * Ruined bridges 
 * Biome specific
     * Desert
         * Pyramids, egyptian based monuments
     * Ashlands
         * Volcanoes
         * Lava springs
+    * Winter lands
+        * Glacial somethings? Fortresses?
+    * Jungle
+        * Aztec inspired monuments
 * Raised rock layer
     * Produces cave entrances
     * Waterfalls
-
+        * Carve rivers from bottom to sea
+* Bridges over rivers
+* Paths between villages/towns/castles?
+    * Have to link on common/pre-defined/randomised points on the edge of world chunks
 
 # Forests
 * Have small chance to have clearing
