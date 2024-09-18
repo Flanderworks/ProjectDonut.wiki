@@ -41,3 +41,4 @@
 ## Terrain
 * [Diamond Sqaure](https://en.wikipedia.org/wiki/Diamond-square_algorithm)
 * [Wave Function Collapse](https://en.wikipedia.org/wiki/Wave_function_collapse)
+    * [mxgmn/WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse)
