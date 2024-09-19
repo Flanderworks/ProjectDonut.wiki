@@ -1,5 +1,7 @@
 Welcome to the ProjectDonut/Flandaria wiki!
 
+![Map](https://github.com/user-attachments/assets/b69634b8-4961-4c51-b952-5017ce696edb)
+
 # Main Menu
 * [World Map](https://github.com/RuggedRadius/ProjectDonut/wiki/World-Map)
     * [Instance Structures](https://github.com/RuggedRadius/ProjectDonut/wiki/Instances)
